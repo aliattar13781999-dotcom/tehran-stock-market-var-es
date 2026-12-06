@@ -49,5 +49,11 @@
 ```matlab
 FullSample_VaR_ES_Descriptive
 Main_VaR_ES_Backtest
+**محل ذخیره نتایج**
 
+با اجرای کدها در متلب، پوشه `results` روی رایانه و کنار پوشه `code` ساخته می‌شود.
+
+خروجی تحلیل کل نمونه: `Final_VaR_ES_Analysis.xlsx`
+
+خروجی پس‌آزمایی: `VaR_ES_Backtest_Results.xlsx`
 
